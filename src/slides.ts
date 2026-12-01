@@ -54,7 +54,7 @@ export const hollyJollyChristmas: PictureSlideProps[] = [
   {
     url: "/assets/holly jolly christmas/5.png",
     scaleStart: 200,
-    xStart: 100,
+    xStart: 40,
     yStart: 34,
     duration: addBuffer(110),
   },
@@ -139,7 +139,7 @@ export const elfOverture: PictureSlideProps[] = [
   {
     url: "/assets/elf/1.jpeg",
     scaleStart: 280,
-    xStart: 30,
+    xStart: 0,
     yStart: 10,
     duration: addBuffer(120),
   },
@@ -342,12 +342,12 @@ export const doctorWho: PictureSlideProps[] = [
   //  7:19 - 7:29
   {
     url: "/assets/doctor who/ttod_06_16x9.jpg",
-    scaleStart: 190,
-    scaleEnd: 190,
+    scaleStart: 220,
+    scaleEnd: 220,
     xStart: -100,
     xEnd: 100,
-    yStart: 12,
-    yEnd: 12,
+    yStart: 50,
+    yEnd: 50,
     delay: 4000,
     duration: addBuffer(15),
   },

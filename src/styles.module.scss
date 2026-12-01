@@ -64,6 +64,10 @@
       transition-delay: var(--delay);
     }
 
+    &[data-transition="true"] &[data-from-zero="true"] {
+      transition: transform cubic-bezier(0.35, 0, 0, 1);
+    }
+
     section:global(.present) &,
     section:global(.past) & {
       transform: translate(var(--x-end), var(--y-end)) scale(var(--scale-end));

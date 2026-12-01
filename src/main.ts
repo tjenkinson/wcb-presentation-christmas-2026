@@ -23,9 +23,9 @@ import {
   walkingInTheAir,
 } from "./slides";
 
-const SLIDE_WIDTH = 1024;
-const SLIDE_HEIGHT = 768;
-const FORCE_PICTURE_SLIDE: "start" | "end" | null = "start";
+const SLIDE_WIDTH = 1920;
+const SLIDE_HEIGHT = 1080;
+const FORCE_PICTURE_SLIDE: "start" | "end" | null = null;
 
 document.documentElement.style.setProperty("--slide-width", `${SLIDE_WIDTH}px`);
 document.documentElement.style.setProperty(
@@ -85,6 +85,7 @@ const pictureSlide = ({
       <img
         class="${styles.imgFull}"
         data-transition=${duration > 0}
+        data-from-zero=${delay > 0}
         data-src="${url}"
         style=${styleMap({
           "--scale-start": `${scaleStart}%`,
@@ -137,7 +138,7 @@ const startSnowfall = () => {
       throw new Error("Unable to create a canvas rendering context");
 
     // Flakes in the far layer are smaller and slower to look distant
-    const depthScale = canvas.dataset.snow === "far" ? 0.55 : 1;
+    const depthScale = (canvas.dataset.snow === "far" ? 0.55 : 1) * 1.2;
     let width = 0;
     let height = 0;
     let pixelRatio = 1;
