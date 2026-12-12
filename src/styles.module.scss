@@ -31,12 +31,12 @@
     }
 
     &.fadeToBlack :global(.slides) > section {
-      transition: opacity 2.8s;
+      transition: opacity 1.7s;
     }
 
     &.fadeToBlack :global(.slides) > section:global(.present) {
       /* TODO set dynamically so when switching slides it still works right */
-      transition-delay: 3s;
+      transition-delay: 2s;
     }
 
     &.fadeToBlack :global(.slides) > section:global(.past) {
