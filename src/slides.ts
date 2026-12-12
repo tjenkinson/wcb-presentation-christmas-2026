@@ -128,9 +128,8 @@ export const jingleBells: PictureSlideProps[] = [
 export const whenIGrowUp: PictureSlideProps[] = [
   {
     url: "/assets/when I grow up/1.jpg",
-    scaleStart: 400,
-    xStart: 50,
-    yStart: -10,
+    scaleStart: 220,
+    yStart: -40,
     duration: addBuffer(270),
   },
 ];
