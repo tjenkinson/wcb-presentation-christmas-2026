@@ -21,6 +21,7 @@ import {
   rockinChristmas,
   superMario,
   walkingInTheAir,
+  whenIGrowUp,
 } from "./slides";
 
 const SLIDE_WIDTH = 1920;
@@ -273,22 +274,27 @@ const logoSlideProps: PictureSlideProps = {
 // TODO the durations
 const pieceSlides: PictureSlideProps[][] = [
   [logoSlideProps],
-  partyDanceMix,
-  superMario,
-  allIWantForChristmas,
-  felizNavidad,
-  chickenRun,
-  fairytaleOfNewYork,
-  howTheGrinchStoleChristmas,
   elfOverture,
-  jingleBells,
-  rockinChristmas,
-  lastChristmas,
-  cowboyChristmas,
-  walkingInTheAir,
   hollyJollyChristmas,
-  polarExpress,
+  rockinChristmas,
+  allIWantForChristmas,
+  lastChristmas,
+  whenIGrowUp,
   doctorWho,
+  superMario,
+  chickenRun,
+
+  [logoSlideProps],
+
+  cowboyChristmas,
+  howTheGrinchStoleChristmas,
+  polarExpress,
+  // twelve days
+  fairytaleOfNewYork,
+  walkingInTheAir,
+  felizNavidad,
+  jingleBells,
+  partyDanceMix,
   [logoSlideProps],
 ];
 
